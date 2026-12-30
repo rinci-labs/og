@@ -6,7 +6,7 @@
       "name": "@rinci/og",
       "dependencies": {
         "@resvg/resvg-js": "^2.6.2",
-        "@rinci/brand": "^0.1.0",
+        "@rinci/brand": "^0.2.0",
         "satori": "^0.60.0",
       },
       "devDependencies": {
@@ -121,7 +121,7 @@
 
     "@resvg/resvg-js-win32-x64-msvc": ["@resvg/resvg-js-win32-x64-msvc@2.6.2", "", { "os": "win32", "cpu": "x64" }, "sha512-ZXtYhtUr5SSaBrUDq7DiyjOFJqBVL/dOBN7N/qmi/pO0IgiWW/f/ue3nbvu9joWE5aAKDoIzy/CxsY0suwGosQ=="],
 
-    "@rinci/brand": ["@rinci/brand@0.1.0", "", { "peerDependencies": { "astro": ">=5", "react": ">=18", "tailwindcss": ">=4" }, "optionalPeers": ["astro", "react", "tailwindcss"] }, "sha512-umjt8mR30QfFnOeY5VyDZvLvh5IZYZuRB7B83ulhQ9KzMlhezHjW7fcanv76g9scRYzBJefvgQBaOhupPs7A6g=="],
+    "@rinci/brand": ["@rinci/brand@0.2.0", "", { "peerDependencies": { "astro": ">=5", "react": ">=18", "tailwindcss": ">=4" }, "optionalPeers": ["astro", "react", "tailwindcss"] }, "sha512-xQxvNxcH0VToAM5QBX+9Mu3SESHsLnMoxwcoNwKCg17joToMdEDgkaiBRDEUmv9X0tkIoc1DVs2ITeaWuKjIDA=="],
 
     "@shuding/opentype.js": ["@shuding/opentype.js@1.4.0-beta.0", "", { "dependencies": { "fflate": "^0.7.3", "string.prototype.codepointat": "^0.2.1" }, "bin": { "ot": "bin/ot" } }, "sha512-3NgmNyH3l/Hv6EvsWJbsvpcpUba6R8IREQ83nH83cyakCw7uM1arZKNfHwv1Wz6jgqrF/j4x5ELvR6PnK9nTcA=="],
 
